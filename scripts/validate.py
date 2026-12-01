@@ -1,7 +1,7 @@
 from pathlib import Path
 import json, re
 root=Path(__file__).resolve().parents[1]
-names={'curriculum-architect','inquiry-explorer','material-creator','world-builder','learning-analyst','teacher-mentor','quality-guardian'}
+names={'teacher-digital-twin', 'education-data-analyst', 'presentation-designer', 'learning-analyst', 'world-builder', 'item-diagnostics', 'prompt-optimizer', 'curriculum-mapper', 'material-creator', 'quality-guardian', 'teacher-mentor', 'education-literature-reviewer', 'worksheet-designer', 'classroom-observer', 'workshop-needs-analyst', 'curriculum-architect', 'teaching-research-assistant', 'inquiry-explorer', 'learning-game-developer'}
 skills=root/'.agents/skills'
 assert {p.name for p in skills.iterdir() if p.is_dir()}==names
 for name in sorted(names):
@@ -17,4 +17,4 @@ for p in root.rglob('*.json'):
     json.loads(p.read_text(encoding='utf-8'))
 for p in ['AGENTS.md','README.md','tests/acceptance.md','templates/brief.json','templates/status.json']:
     assert (root/p).is_file(), p
-print('PASS: seven skills, metadata, workflow paths, JSON and required files')
+print('PASS: nineteen skills, metadata, workflow paths, JSON and required files')

@@ -23,3 +23,10 @@
 - [Markdown 知識庫](docs/wisdom-key-pro/wisdom-key-pro.md)
 - [JSON 資料庫](docs/wisdom-key-pro/wisdom-key-pro.json)
 - 預定 Pages 網址：https://moodlela914.github.io/EDU-FORGE-2030/wisdom-key-pro/ （須啟用 Pages，來源 main /docs，並確認部署成功）。
+
+## EDU FORGE Studio v2.0
+
+[教育資源中心](docs/index.html) 提供六項教學資源、19 項教育 Skills、Mission Control 與生日紀念館。操作在瀏覽器本機進行；AI 指令須交給外部工具執行。詳見 [完整資源清冊](MASTER-COLLECTION.md)。
+
+### 本機驗證
+安裝 Node.js 和 Python 後，執行 `npm ci`，再執行 `npx playwright install chromium`（若尚未安裝）及 `npx playwright test --timeout=45000`。測試伺服器只監聽本機 8766 埠，使用隔離的瀏覽器資料；不代表實機或正式部署已驗證。

@@ -1,0 +1,1 @@
+本檔為基線驗證紀錄，並非本次網站完整驗收結果。最新可執行的檢查請參考專案 scripts/validate-master.py 和 tests/playwright-v2/；未經實際執行不得視為通過。

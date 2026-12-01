@@ -1,0 +1,780 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2027 實踐型時光膠囊</title><style>
+:root{color-scheme:dark;--bg:#101827;--panel:#1a263a;--line:#394a61;--gold:#f4c975;--muted:#b7c5d9}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f3f6fa;font:16px/1.65 system-ui,sans-serif}header{padding:38px max(5vw,20px);background:linear-gradient(120deg,#293c59,#152033);border-bottom:1px solid var(--line)}h1{font-size:clamp(26px,4vw,44px);margin:0}h2,h3{line-height:1.3}.gold{color:var(--gold)}small,.muted{color:var(--muted)}main{max-width:1200px;margin:auto;padding:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}.panel,details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:12px 0}details{padding:12px 16px}summary{cursor:pointer;font-weight:bold}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:#293a52;border:1px solid #526681;border-radius:8px;padding:9px 13px}button:hover,button:focus-visible{border-color:var(--gold)}button.primary{background:var(--gold);color:#162033;font-weight:bold}input:not([type=checkbox]),textarea,select{background:#101827;border:1px solid #526681;padding:9px;border-radius:8px;width:100%;min-width:0}textarea{min-height:70px;resize:vertical}label{display:block;margin:8px 0}input[type=checkbox]{width:20px;height:20px;vertical-align:middle;accent-color:#d1aa63}progress{width:100%;height:16px;accent-color:#e2b86b}nav,.actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}nav button[aria-pressed=true]{background:var(--gold);color:#152033}.week{border-top:1px solid var(--line);padding:12px 0}.week h3{margin:0}.stat{font-size:30px;font-weight:bold;color:var(--gold)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row>*{flex:1;min-width:130px}.letter{white-space:pre-wrap;max-width:780px}footer{padding:24px;text-align:center;color:var(--muted)}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}@media(max-width:600px){main{padding:12px}.panel{padding:13px}header{padding:24px 16px}}@media(prefers-reduced-motion:no-preference){button{transition:background .15s}}
+</style><style id="studio-design">:root{color-scheme:light;--bg:#f4f7fa;--panel:#fff;--card:#fff;--line:#d6e1eb;--ink:#13233a;--muted:#52677c;--gold:#b77427}body{background:#f4f7fa!important;color:#13233a!important;font-family:system-ui,"Microsoft JhengHei",sans-serif!important}body>header{background:linear-gradient(115deg,#101e34,#1a304b)!important;color:#fff!important;border-color:#35455c!important}body>header p{color:#cdd8e6}body>header a{color:#efc77d!important}.studio-brand{background:#101e34;color:#fff;display:flex;justify-content:space-between;gap:12px;align-items:center;padding:16px max(calc((100% - 1200px)/2),24px);font-weight:800;letter-spacing:.06em;font-size:15px}.studio-brand a{color:#f1c675!important;text-decoration:none;letter-spacing:0;font-weight:600}.studio-guide{max-width:1200px;margin:28px auto 12px;padding:22px 25px;background:#fff;border:1px solid #d6e1eb;border-left:5px solid #e3a347;border-radius:13px;box-shadow:0 5px 20px #1f365008}.studio-guide h2{margin:0 0 5px;color:#13233a;font-size:22px}.studio-guide p{margin:5px 0;color:#50657b}.studio-guide .guide-steps{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}.studio-guide strong{color:#9d5c1d}.studio-guide .boundary{border-top:1px solid #e3eaf1;padding-top:10px}.panel,.card,main details,main article{background:#fff!important;color:#13233a!important;border-color:#d6e1eb!important}main>article:has(.panel){background:transparent!important;border:0!important;padding:0!important}main>article .panel{background:#fff!important}main a{color:#174e7c}small,.muted{color:#52677c!important}main button,main input:not([type=checkbox]),main textarea,main select{background:#f5f8fb!important;color:#152b42!important;border:1px solid #aebfd0!important}main button.primary,main .primary{background:#e5b762!important;color:#17283d!important;border-color:#d4a755!important}main button.active,main button[aria-current=true],main button[aria-pressed=true]{background:#dae8f2!important;border-color:#527b9d!important;color:#13233a!important}.tag,.gold,.stat,.stats b,#message{color:#986120!important}header .gold,header .eyebrow,header .stats b,header .stat,header .stat b{color:#efc77d!important}header small,header .muted{color:#cdd8e6!important}.entry strong{color:#986120!important}.steps li{background:#f1f6f9!important;color:#13233a!important}.notice{border-color:#dba44d!important}footer{color:#52677c!important}#toast{background:#1c3048!important;color:white!important}dialog{background:#fff!important;color:#13233a!important;border-color:#d6e1eb!important}dialog pre{background:#eef3f7!important;color:#13233a!important}dialog a{color:#174e7c!important}dialog button,dialog a.btn{background:#edf3f8!important;color:#153b5d!important;border-color:#aebfd0!important}dialog::backdrop{background:#061325bb}main pre{overflow-wrap:anywhere}input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #df9f3a!important;outline-offset:2px}@media(max-width:850px){.studio-guide{margin:18px 14px 8px}.studio-guide .guide-steps{grid-template-columns:1fr;gap:5px}}@media print{.studio-brand,.studio-guide{display:none!important}}</style></head><body><div class="studio-brand"><span>EDU FORGE STUDIO</span><a href="../index.html">返回資源首頁</a></div><header><small class="gold">EDU FORGE STUDIO / 教育資源</small><h1>2027 實踐型時光膠囊</h1><p>52 個每週挑戰 · 12 個月里程碑 · 4 個季度旗艦</p><div id="overview" class="grid"></div><progress id="progress" max="52" value="0" aria-label="年度任務進度"></progress><p id="notice" role="status" aria-live="polite"></p></header><section class="studio-guide" aria-label="使用說明"><h2>如何使用｜用一年的小步驟累積教學成果</h2><div class="guide-steps"><p><strong>第一步</strong>　從每週任務、季度旗艦或成果指標，選擇現在要完成的項目。</p><p><strong>第二步</strong>　填寫成果證據後標記完成，也可記錄反思、匯出報告和備份。</p></div><p class="boundary">進度由使用者手動記錄，資料儲存在本機瀏覽器。</p></section><main><nav id="nav" aria-label="功能導覽"></nav><section id="plan"><div class="panel"><p id="schedule"></p><div class="row"><label>搜尋任務<input id="query" type="search" placeholder="例如：探究、研習"></label><label>月份<select id="month"><option value="">全部月份</option></select></label><label><input id="pending" type="checkbox"> 只顯示未完成</label></div><p id="count" class="muted"></p></div><div id="weeks"></div></section><section id="flagships" style="display:none"></section><section id="indicators" style="display:none"></section><section id="skills" style="display:none"></section><section id="capsule" style="display:none"></section><section id="backup" style="display:none"><div class="panel"><h2>資料管理</h2><p>資料保存在本機瀏覽器。請定期下載備份，不要填入學生姓名等個資。</p><div class="actions"><button id="export" class="primary">匯出進度 JSON</button><button id="exportPlan">匯出年度計畫 JSON</button><button id="report">下載成果 Markdown</button><button id="import">匯入進度備份</button><input type="file" id="file" accept=".json,application/json" hidden><button id="reset">清除全部進度</button></div></div></section></main><footer>2027 年度行動手冊 · 本機管理工具，無 AI API 或外部資料傳輸</footer><script type="application/json" id="data">{
+  "version": 1,
+  "year": 2027,
+  "weekly_hours": 2,
+  "months": [
+    {
+      "id": "M01",
+      "month": 1,
+      "title": "盤點與基準",
+      "goal": "建立教育工作資產清冊與個人能力基準",
+      "deliverable": "能力自評、資產清冊與年度任務規格",
+      "weeks": [
+        "W01",
+        "W02",
+        "W03",
+        "W04"
+      ]
+    },
+    {
+      "id": "M02",
+      "month": 2,
+      "title": "Skills 工程化",
+      "goal": "完成可重用的教育能力及交接規格",
+      "deliverable": "兩個核心工作流程的可重現測試",
+      "weeks": [
+        "W05",
+        "W06",
+        "W07",
+        "W08"
+      ]
+    },
+    {
+      "id": "M03",
+      "month": 3,
+      "title": "工作台與發布",
+      "goal": "讓資源中心具備可操作入口與驗收紀錄",
+      "deliverable": "Q1 旗艦：教育 Agent 工作台可用版本",
+      "weeks": [
+        "W09",
+        "W10",
+        "W11",
+        "W12",
+        "W13"
+      ]
+    },
+    {
+      "id": "M04",
+      "month": 4,
+      "title": "探究讀寫",
+      "goal": "設計可試教的探究與讀寫課程",
+      "deliverable": "問題鏈、CER 鷹架與試教規準",
+      "weeks": [
+        "W14",
+        "W15",
+        "W16",
+        "W17"
+      ]
+    },
+    {
+      "id": "M05",
+      "month": 5,
+      "title": "沉浸式互動",
+      "goal": "完成一個 360 度 SEL 或探究教材",
+      "deliverable": "可操作網站及素材授權清冊",
+      "weeks": [
+        "W18",
+        "W19",
+        "W20",
+        "W21"
+      ]
+    },
+    {
+      "id": "M06",
+      "month": 6,
+      "title": "運算思維與課堂移轉",
+      "goal": "將教學設計變成學生作品與學習證據",
+      "deliverable": "Q2 旗艦：兩套可試教的創新課程",
+      "weeks": [
+        "W22",
+        "W23",
+        "W24",
+        "W25",
+        "W26"
+      ]
+    },
+    {
+      "id": "M07",
+      "month": 7,
+      "title": "教育研究規劃",
+      "goal": "建立可行的行動研究與倫理協定",
+      "deliverable": "研究問題、資料計畫及同意流程",
+      "weeks": [
+        "W27",
+        "W28",
+        "W29",
+        "W30"
+      ]
+    },
+    {
+      "id": "M08",
+      "month": 8,
+      "title": "學習分析",
+      "goal": "建立可重現的資料分析流程",
+      "deliverable": "匿名分析模板與回饋規則",
+      "weeks": [
+        "W31",
+        "W32",
+        "W33",
+        "W34"
+      ]
+    },
+    {
+      "id": "M09",
+      "month": 9,
+      "title": "研究報告與驗證",
+      "goal": "將研究方法轉為可供同儕檢閱的成果",
+      "deliverable": "Q3 旗艦：教育研究與分析工具包",
+      "weeks": [
+        "W35",
+        "W36",
+        "W37",
+        "W38",
+        "W39"
+      ]
+    },
+    {
+      "id": "M10",
+      "month": 10,
+      "title": "教師研習共創",
+      "goal": "將個人能力轉為教師可帶走的研習成果",
+      "deliverable": "一套 180 分鐘研習與共備手冊",
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43"
+      ]
+    },
+    {
+      "id": "M11",
+      "month": 11,
+      "title": "社群與知識傳承",
+      "goal": "建立可移植的教師共創資源",
+      "deliverable": "公開候選資源包與共創規則",
+      "weeks": [
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ]
+    },
+    {
+      "id": "M12",
+      "month": 12,
+      "title": "年度成果與下一年",
+      "goal": "以可驗證成果回顧並規劃下一年",
+      "deliverable": "Q4 旗艦：教師共創與年度作品集",
+      "weeks": [
+        "W48",
+        "W49",
+        "W50",
+        "W51",
+        "W52"
+      ]
+    }
+  ],
+  "weeks": [
+    {
+      "id": "W01",
+      "month": 1,
+      "title": "盤點現有 EDU FORGE 資源",
+      "action": "列出七大核心 Agent、12 個擴充 Skills 與網站的實際路徑及缺漏",
+      "acceptance": "資產清冊至少含 15 筆、每筆有狀態",
+      "start": "2027-01-01",
+      "end": "2027-01-07",
+      "hours": 2
+    },
+    {
+      "id": "W02",
+      "month": 1,
+      "title": "建立能力基準",
+      "action": "以課程設計、AI 素養、程式、研究、研習五面向自評並附證據",
+      "acceptance": "5 項基準分數及證據",
+      "start": "2027-01-08",
+      "end": "2027-01-14",
+      "hours": 2
+    },
+    {
+      "id": "W03",
+      "month": 1,
+      "title": "建立需求優先矩陣",
+      "action": "將日常備課及研習痛點依頻率與影響排序",
+      "acceptance": "至少 5 項需求及排序依據",
+      "start": "2027-01-15",
+      "end": "2027-01-21",
+      "hours": 2
+    },
+    {
+      "id": "W04",
+      "month": 1,
+      "title": "設定年度驗收協定",
+      "action": "定義產物、測試、個資、版本紀錄規則",
+      "acceptance": "一份可執行驗收清單",
+      "start": "2027-01-22",
+      "end": "2027-01-28",
+      "hours": 2
+    },
+    {
+      "id": "W05",
+      "month": 2,
+      "title": "核對 Skills 目錄",
+      "action": "檢查核心及擴充 Skill 的 frontmatter 和引用路徑",
+      "acceptance": "一份結構檢核報告",
+      "start": "2027-01-29",
+      "end": "2027-02-04",
+      "hours": 2
+    },
+    {
+      "id": "W06",
+      "month": 2,
+      "title": "設計備課交接契約",
+      "action": "以國小資訊課設計 brief/status 及角色輸出",
+      "acceptance": "兩份 JSON 範本與一例交接",
+      "start": "2027-02-05",
+      "end": "2027-02-11",
+      "hours": 2
+    },
+    {
+      "id": "W07",
+      "month": 2,
+      "title": "測試 Codex 工作流程",
+      "action": "用同一份教案需求執行角色流程，保留真實紀錄",
+      "acceptance": "一次測試及缺陷清單",
+      "start": "2027-02-12",
+      "end": "2027-02-18",
+      "hours": 2
+    },
+    {
+      "id": "W08",
+      "month": 2,
+      "title": "測試 Antigravity 工作流程",
+      "action": "重跑相同需求，比較成果、權限及差異",
+      "acceptance": "一次測試與跨平台比較",
+      "start": "2027-02-19",
+      "end": "2027-02-25",
+      "hours": 2
+    },
+    {
+      "id": "W09",
+      "month": 3,
+      "title": "整合 Mission Control",
+      "action": "接入核心角色及擴充 Skills 索引，不假裝執行 Agent",
+      "acceptance": "19 個能力入口及對應路徑",
+      "start": "2027-02-26",
+      "end": "2027-03-04",
+      "hours": 2
+    },
+    {
+      "id": "W10",
+      "month": 3,
+      "title": "整合資源網站",
+      "action": "建立提示詞、研習、工具箱等資源分類及連結",
+      "acceptance": "至少 5 個有效資源入口",
+      "start": "2027-03-05",
+      "end": "2027-03-11",
+      "hours": 2
+    },
+    {
+      "id": "W11",
+      "month": 3,
+      "title": "執行瀏覽器驗收",
+      "action": "測試搜尋、匯入匯出、鍵盤與平板尺寸",
+      "acceptance": "至少 8 項操作測試結果",
+      "start": "2027-03-12",
+      "end": "2027-03-18",
+      "hours": 2
+    },
+    {
+      "id": "W12",
+      "month": 3,
+      "title": "建立發布紀錄",
+      "action": "確認 GitHub Pages 權限、版本與實際網址",
+      "acceptance": "一份發布或阻擋紀錄",
+      "start": "2027-03-19",
+      "end": "2027-03-25",
+      "hours": 2
+    },
+    {
+      "id": "W13",
+      "month": 3,
+      "title": "季度回顧",
+      "action": "以驗收紀錄檢查未完成項目並縮減下一季範圍",
+      "acceptance": "一份 Q1 回顧及待辦",
+      "start": "2027-03-26",
+      "end": "2027-04-01",
+      "hours": 2
+    },
+    {
+      "id": "W14",
+      "month": 4,
+      "title": "選擇真實探究議題",
+      "action": "以校園或生活現象建構可蒐證問題",
+      "acceptance": "一份驅動問題與來源表",
+      "start": "2027-04-02",
+      "end": "2027-04-08",
+      "hours": 2
+    },
+    {
+      "id": "W15",
+      "month": 4,
+      "title": "設計讀寫鷹架",
+      "action": "製作證據表、主張句型及同儕修訂流程",
+      "acceptance": "一份學生版及教師版",
+      "start": "2027-04-09",
+      "end": "2027-04-15",
+      "hours": 2
+    },
+    {
+      "id": "W16",
+      "month": 4,
+      "title": "建立 AI 導師限制",
+      "action": "要求先提問再給提示，保留學生獨立思考",
+      "acceptance": "三種對話測試案例",
+      "start": "2027-04-16",
+      "end": "2027-04-22",
+      "hours": 2
+    },
+    {
+      "id": "W17",
+      "month": 4,
+      "title": "進行小規模試教或演練",
+      "action": "記錄學生或教師演練的困難點，明示資料性質",
+      "acceptance": "一份匿名觀察紀錄",
+      "start": "2027-04-23",
+      "end": "2027-04-29",
+      "hours": 2
+    },
+    {
+      "id": "W18",
+      "month": 5,
+      "title": "編寫校園情境腳本",
+      "action": "建立三個可探索場景及學生行動選項",
+      "acceptance": "三個場景與反思問題",
+      "start": "2027-04-30",
+      "end": "2027-05-06",
+      "hours": 2
+    },
+    {
+      "id": "W19",
+      "month": 5,
+      "title": "製作全景素材規格",
+      "action": "建立中英文 2:1 全景提示詞及接縫檢查",
+      "acceptance": "三份提示詞及素材清冊",
+      "start": "2027-05-07",
+      "end": "2027-05-13",
+      "hours": 2
+    },
+    {
+      "id": "W20",
+      "month": 5,
+      "title": "建置互動原型",
+      "action": "以單檔 HTML 實現探索、回饋與重設",
+      "acceptance": "一個可操作原型",
+      "start": "2027-05-14",
+      "end": "2027-05-20",
+      "hours": 2
+    },
+    {
+      "id": "W21",
+      "month": 5,
+      "title": "進行可及性驗收",
+      "action": "檢查觸控、鍵盤、靜音及非沉浸替代",
+      "acceptance": "至少 6 項測試紀錄",
+      "start": "2027-05-21",
+      "end": "2027-05-27",
+      "hours": 2
+    },
+    {
+      "id": "W22",
+      "month": 6,
+      "title": "設計學生遊戲任務",
+      "action": "用分解、抽象、演算法與除錯設計學習任務",
+      "acceptance": "一份任務卡及偽碼範例",
+      "start": "2027-05-28",
+      "end": "2027-06-03",
+      "hours": 2
+    },
+    {
+      "id": "W23",
+      "month": 6,
+      "title": "建立程式測試卡",
+      "action": "設計正常、邊界、錯誤輸入，讓學生解釋修正",
+      "acceptance": "至少 5 個測試案例",
+      "start": "2027-06-04",
+      "end": "2027-06-10",
+      "hours": 2
+    },
+    {
+      "id": "W24",
+      "month": 6,
+      "title": "試教或同儕演練",
+      "action": "依實際授權蒐集匿名作品，沒有班級則進行同儕演練",
+      "acceptance": "一份明示來源的作品紀錄",
+      "start": "2027-06-11",
+      "end": "2027-06-17",
+      "hours": 2
+    },
+    {
+      "id": "W25",
+      "month": 6,
+      "title": "比較教學路徑",
+      "action": "比較探究與沉浸課的目標、活動和證據",
+      "acceptance": "一份比較矩陣",
+      "start": "2027-06-18",
+      "end": "2027-06-24",
+      "hours": 2
+    },
+    {
+      "id": "W26",
+      "month": 6,
+      "title": "季度回顧與修訂",
+      "action": "依真實觀察修訂兩套教材，不宣稱未證實成效",
+      "acceptance": "兩份修訂版及 Q2 回顧",
+      "start": "2027-06-25",
+      "end": "2027-07-01",
+      "hours": 2
+    },
+    {
+      "id": "W27",
+      "month": 7,
+      "title": "定義研究問題",
+      "action": "從試教困難形成一個可觀察的研究問題",
+      "acceptance": "一個研究問題及操作定義",
+      "start": "2027-07-02",
+      "end": "2027-07-08",
+      "hours": 2
+    },
+    {
+      "id": "W28",
+      "month": 7,
+      "title": "規劃資料蒐集",
+      "action": "設計前後任務、觀課表及匿名編碼",
+      "acceptance": "一份資料字典與蒐集表",
+      "start": "2027-07-09",
+      "end": "2027-07-15",
+      "hours": 2
+    },
+    {
+      "id": "W29",
+      "month": 7,
+      "title": "查閱教育文獻",
+      "action": "查證與問題相關的來源，記錄年份及限制",
+      "acceptance": "至少 3 筆可追溯來源",
+      "start": "2027-07-16",
+      "end": "2027-07-22",
+      "hours": 2
+    },
+    {
+      "id": "W30",
+      "month": 7,
+      "title": "審查研究倫理",
+      "action": "確認學校規範、同意、保存及刪除政策",
+      "acceptance": "一份倫理檢核與未決事項",
+      "start": "2027-07-23",
+      "end": "2027-07-29",
+      "hours": 2
+    },
+    {
+      "id": "W31",
+      "month": 8,
+      "title": "清理練習資料",
+      "action": "用自造且明示的測試資料驗證欄位、缺值及重複",
+      "acceptance": "一份清理前後紀錄",
+      "start": "2027-07-30",
+      "end": "2027-08-05",
+      "hours": 2
+    },
+    {
+      "id": "W32",
+      "month": 8,
+      "title": "建立描述統計",
+      "action": "計算樣本數、平均、分布與缺失比例",
+      "acceptance": "一份可重算的統計報告",
+      "start": "2027-08-06",
+      "end": "2027-08-12",
+      "hours": 2
+    },
+    {
+      "id": "W33",
+      "month": 8,
+      "title": "編碼學生作品",
+      "action": "以四級規準對匿名或示範作品編碼並註記來源",
+      "acceptance": "至少 5 份評分及理由",
+      "start": "2027-08-13",
+      "end": "2027-08-19",
+      "hours": 2
+    },
+    {
+      "id": "W34",
+      "month": 8,
+      "title": "設計回饋與再評量",
+      "action": "從觀察證據提出補救活動及再評量題",
+      "acceptance": "兩組回饋與再評量方案",
+      "start": "2027-08-20",
+      "end": "2027-08-26",
+      "hours": 2
+    },
+    {
+      "id": "W35",
+      "month": 9,
+      "title": "建立分析儀表板",
+      "action": "展示匿名或明示示範資料及分母",
+      "acceptance": "一個可操作分析頁或試算表",
+      "start": "2027-08-27",
+      "end": "2027-09-02",
+      "hours": 2
+    },
+    {
+      "id": "W36",
+      "month": 9,
+      "title": "執行反證審查",
+      "action": "辨識替代解釋、偏差及不能推論的結論",
+      "acceptance": "一份限制與反證表",
+      "start": "2027-09-03",
+      "end": "2027-09-09",
+      "hours": 2
+    },
+    {
+      "id": "W37",
+      "month": 9,
+      "title": "整理行動研究紀錄",
+      "action": "依計畫、行動、觀察、反思整理實際證據",
+      "acceptance": "一份研究紀錄草稿",
+      "start": "2027-09-10",
+      "end": "2027-09-16",
+      "hours": 2
+    },
+    {
+      "id": "W38",
+      "month": 9,
+      "title": "邀請同儕審閱或自審",
+      "action": "使用明確規準記錄回饋，不虛構審閱者",
+      "acceptance": "一份回饋及修訂表",
+      "start": "2027-09-17",
+      "end": "2027-09-23",
+      "hours": 2
+    },
+    {
+      "id": "W39",
+      "month": 9,
+      "title": "季度回顧",
+      "action": "將研究工具、資料規格及倫理清單封裝",
+      "acceptance": "一個可重用工具包及 Q3 回顧",
+      "start": "2027-09-24",
+      "end": "2027-09-30",
+      "hours": 2
+    },
+    {
+      "id": "W40",
+      "month": 10,
+      "title": "分析研習需求",
+      "action": "使用已授權匿名回饋或明示演練案例建立需求矩陣",
+      "acceptance": "至少 5 項需求與對應解法",
+      "start": "2027-10-01",
+      "end": "2027-10-07",
+      "hours": 2
+    },
+    {
+      "id": "W41",
+      "month": 10,
+      "title": "改編研習方案",
+      "action": "以終為始設計 180 分鐘探究或 Agent 研習",
+      "acceptance": "時數加總正確的講師手冊",
+      "start": "2027-10-08",
+      "end": "2027-10-14",
+      "hours": 2
+    },
+    {
+      "id": "W42",
+      "month": 10,
+      "title": "製作分層實作任務",
+      "action": "提供入門與進階路徑、示例及設備備援",
+      "acceptance": "兩種實作任務及成果規準",
+      "start": "2027-10-15",
+      "end": "2027-10-21",
+      "hours": 2
+    },
+    {
+      "id": "W43",
+      "month": 10,
+      "title": "進行講師演練",
+      "action": "以計時及操作檢查測試研習流程",
+      "acceptance": "一份演練紀錄及修訂",
+      "start": "2027-10-22",
+      "end": "2027-10-28",
+      "hours": 2
+    },
+    {
+      "id": "W44",
+      "month": 11,
+      "title": "整理作品集",
+      "action": "為年度作品加入目的、版本、來源及測試狀態",
+      "acceptance": "至少 8 個作品索引",
+      "start": "2027-10-29",
+      "end": "2027-11-04",
+      "hours": 2
+    },
+    {
+      "id": "W45",
+      "month": 11,
+      "title": "制定共創規則",
+      "action": "規劃貢獻流程、授權選擇及教師審核",
+      "acceptance": "一份 CONTRIBUTING 草案",
+      "start": "2027-11-05",
+      "end": "2027-11-11",
+      "hours": 2
+    },
+    {
+      "id": "W46",
+      "month": 11,
+      "title": "進行資源可用性檢查",
+      "action": "以另一位教師視角測試安裝、操作、下載",
+      "acceptance": "至少 5 項可用性檢核",
+      "start": "2027-11-12",
+      "end": "2027-11-18",
+      "hours": 2
+    },
+    {
+      "id": "W47",
+      "month": 11,
+      "title": "規劃課堂移轉追蹤",
+      "action": "設計兩至四週自願回饋與學習證據紀錄",
+      "acceptance": "一份追蹤表及隱私說明",
+      "start": "2027-11-19",
+      "end": "2027-11-25",
+      "hours": 2
+    },
+    {
+      "id": "W48",
+      "month": 12,
+      "title": "整理年度指標",
+      "action": "逐項核對完成紀錄、作品路徑及測試證據",
+      "acceptance": "一份指標達成表",
+      "start": "2027-11-26",
+      "end": "2027-12-02",
+      "hours": 2
+    },
+    {
+      "id": "W49",
+      "month": 12,
+      "title": "再次評估專業能力",
+      "action": "用一月相同規準評分，附新增證據",
+      "acceptance": "五面向前後比較",
+      "start": "2027-12-03",
+      "end": "2027-12-09",
+      "hours": 2
+    },
+    {
+      "id": "W50",
+      "month": 12,
+      "title": "完成年度資源封裝",
+      "action": "備份 Markdown、JSON、HTML 與版本紀錄",
+      "acceptance": "一份可還原的資源包",
+      "start": "2027-12-10",
+      "end": "2027-12-16",
+      "hours": 2
+    },
+    {
+      "id": "W51",
+      "month": 12,
+      "title": "撰寫年度教學反思",
+      "action": "區分已證實、推測及下一年待驗證目標",
+      "acceptance": "一份年度反思與 2028 優先項目",
+      "start": "2027-12-17",
+      "end": "2027-12-23",
+      "hours": 2
+    },
+    {
+      "id": "W52",
+      "month": 12,
+      "title": "開啟時光膠囊",
+      "action": "閱讀年初信件，檢視目標及調整工作負荷",
+      "acceptance": "一封回信及 Q4 回顧",
+      "start": "2027-12-24",
+      "end": "2027-12-31",
+      "hours": 2
+    }
+  ],
+  "quarters": [
+    {
+      "id": "Q1",
+      "title": "教育 Agent 工作台與資源中心",
+      "acceptance": "完成 19 項能力索引、至少 5 個資源入口、8 項操作驗收；發布須有實際網址。"
+    },
+    {
+      "id": "Q2",
+      "title": "創新課程與沉浸式教材",
+      "acceptance": "完成兩套教案、至少一個互動原型、6 項可及性檢查及一份試教或演練紀錄。"
+    },
+    {
+      "id": "Q3",
+      "title": "教育行動研究與分析工具包",
+      "acceptance": "完成研究計畫、3 筆可查來源、資料字典、可重算分析、倫理檢查與限制說明。"
+    },
+    {
+      "id": "Q4",
+      "title": "教師共創與年度作品集",
+      "acceptance": "完成一套 180 分鐘研習、至少 8 件作品索引、共創規則及年度反思。"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "weekly",
+      "title": "每週任務完成數",
+      "target": 52,
+      "evidence": "有作品或紀錄的週任務"
+    },
+    {
+      "id": "monthly",
+      "title": "月里程碑驗收數",
+      "target": 12,
+      "evidence": "完成當月產物且已審查"
+    },
+    {
+      "id": "quarter",
+      "title": "季度旗艦驗收數",
+      "target": 4,
+      "evidence": "符合季度驗收條件"
+    },
+    {
+      "id": "lessons",
+      "title": "可試教課程數",
+      "target": 2,
+      "evidence": "具目標、活動、評量與修訂版"
+    },
+    {
+      "id": "workshops",
+      "title": "研習方案演練數",
+      "target": 1,
+      "evidence": "完成計時及演練紀錄"
+    },
+    {
+      "id": "portfolio",
+      "title": "作品集索引數",
+      "target": 8,
+      "evidence": "有連結、版本與證據"
+    },
+    {
+      "id": "sources",
+      "title": "可查證教育文獻數",
+      "target": 3,
+      "evidence": "有來源、年份及限制"
+    }
+  ],
+  "letter": "給 2027 年底的自己：\n\n今天我選擇用一年的時間，把 AI 的新奇感轉為真正的教育能力。希望你已經完成的不只是網站和 Skills，而是能讓教師更自在地備課、讓學生更主動地探索的作品。請看看那些留下的測試、教案、研究紀錄與教師回饋：它們比工具數量更重要。\n\n如果計畫沒有全部完成，也請依證據重新排序；不要為了追趕技術而犧牲教學品質、學生隱私或生活。每週兩小時只是建議，不是負擔。願你仍有好奇心、願意與同儕分享，也保有休息的時間。\n\n請用一封回信回答：哪一件作品真正改善了教學？哪一個假設被推翻？下一年最值得做的是什麼？\n\n2026 年 12 月 1 日的你",
+  "schedule_note": "採 52 個自訂週期：1/1–1/7 起，每七天一週，最後一週含 12/31。月份為任務主題分組，不必與日曆月完全重合。每週建議 2 小時，依教學負荷調整。"
+}</script><script>
+'use strict';const D=JSON.parse(document.getElementById('data').textContent),$=id=>document.getElementById(id),KEY='edu-forge-capsule-2027-v1',dimensions=['課程設計','AI 素養','程式開發','研究分析','教師研習'];
+function fresh(){return {version:1,weeks:{},milestones:{},metrics:{},skills:{},reflection:''}}
+function normalize(s){if(!s||s.version!==1||!s.weeks||typeof s.weeks!=='object'||Array.isArray(s.weeks)||!s.milestones||typeof s.milestones!=='object'||!s.metrics||typeof s.metrics!=='object'||!s.skills||typeof s.skills!=='object')throw Error('備份格式不正確');const o=fresh();const str=x=>typeof x==='string'?x.slice(0,20000):'';for(const w of D.weeks){const v=s.weeks[w.id];if(v&&typeof v==='object'){o.weeks[w.id]={done:v.done===true&&!!str(v.evidence).trim(),evidence:str(v.evidence),note:str(v.note)}}}for(const m of [...D.months,...D.quarters]){const v=s.milestones[m.id];if(v&&typeof v==='object')o.milestones[m.id]={done:v.done===true&&!!str(v.evidence).trim(),evidence:str(v.evidence)}}for(const m of D.metrics.slice(3)){const v=s.metrics[m.id];if(v&&typeof v==='object')o.metrics[m.id]={count:Number.isInteger(v.count)&&v.count>=0&&v.count<=100000?v.count:0,evidence:str(v.evidence)}}for(const d of dimensions){const v=s.skills[d];if(v&&typeof v==='object')o.skills[d]={before:[1,2,3,4,5].includes(v.before)?v.before:0,after:[1,2,3,4,5].includes(v.after)?v.after:0,evidence:str(v.evidence)}}o.reflection=str(s.reflection);return o}
+let S=fresh();try{const raw=localStorage.getItem(KEY);if(raw)S=normalize(JSON.parse(raw))}catch(e){$('notice').textContent='無法讀取本機資料，請匯入備份。'}
+function el(tag,text,cls){const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x}function btn(text,fn){const x=el('button',text);x.type='button';x.onclick=fn;return x}function notify(s){$('notice').textContent=s}function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){notify('本機儲存失敗，請立即匯出備份。')}overview()}
+function counts(){return [D.weeks.filter(w=>S.weeks[w.id]?.done).length,D.months.filter(w=>S.milestones[w.id]?.done).length,D.quarters.filter(w=>S.milestones[w.id]?.done).length]}
+function overview(){const c=counts();$('overview').replaceChildren();['週任務','月里程碑','季度旗艦'].forEach((t,i)=>{const x=el('div');x.append(el('small',t),el('div',c[i]+' / '+[52,12,4][i],'stat'));$('overview').append(x)});$('progress').value=c[0]}
+function field(parent,label,value,fn,area=false){const l=el('label',label);const x=el(area?'textarea':'input');x.value=value||'';x.oninput=()=>fn(x.value);l.append(x);parent.append(l);return x}
+function check(parent,label,checked,fn){const l=el('label'),x=el('input');x.type='checkbox';x.checked=checked;x.onchange=()=>fn(x);l.append(x,document.createTextNode(' '+label));parent.append(l);return x}
+function milestone(parent,m){let v=S.milestones[m.id]??={done:false,evidence:''};const c=check(parent,'已驗收（需成果證據）',v.done,x=>{if(x.checked&&!v.evidence.trim()){x.checked=false;notify('請先填寫成果證據。');return}v.done=x.checked;save()});field(parent,'成果證據／檔案路徑',v.evidence,x=>{v.evidence=x;if(!x.trim()){v.done=false;c.checked=false}save()})}
+function renderWeeks(){const q=$('query').value.trim().toLowerCase(),m=$('month').value,pend=$('pending').checked;const list=D.weeks.filter(w=>(!m||String(w.month)===m)&&(!pend||!S.weeks[w.id]?.done)&&(!q||JSON.stringify(w).toLowerCase().includes(q)));$('count').textContent='顯示 '+list.length+' / 52 個任務';$('weeks').replaceChildren();for(const m of D.months){const group=list.filter(w=>w.month===m.month);if(!group.length)continue;const d=el('details');d.open=true;d.append(el('summary',m.month+' 月｜'+m.title),el('p',m.goal),el('p','里程碑：'+m.deliverable));milestone(d,m);for(const w of group){const card=el('div',undefined,'week');card.append(el('h3',w.id+' '+w.title),el('small',w.start+' ～ '+w.end+' · 建議 2 小時'),el('p',w.action),el('p','驗收：'+w.acceptance));const v=S.weeks[w.id]??={done:false,evidence:'',note:''};const c=check(card,'任務完成（需證據）',v.done,x=>{if(x.checked&&!v.evidence.trim()){x.checked=false;notify('請先填寫成果證據。');return}v.done=x.checked;save();if(pend)renderWeeks()});field(card,'成果證據／檔案路徑',v.evidence,x=>{v.evidence=x;if(!x.trim()){v.done=false;c.checked=false}save()});field(card,'反思與下一步',v.note,x=>{v.note=x;save()},true);d.append(card)}$('weeks').append(d)}}
+function renderFlagships(){$('flagships').replaceChildren();for(const q of D.quarters){const p=el('div',undefined,'panel');p.append(el('h2',q.id+'｜'+q.title),el('p',q.acceptance));milestone(p,q);$('flagships').append(p)}}
+function renderIndicators(){$('indicators').replaceChildren();const c=counts();D.metrics.forEach((m,i)=>{const p=el('div',undefined,'panel');p.append(el('h3',m.title),el('p','目標：'+m.target+'｜證據：'+m.evidence));if(i<3){p.append(el('div',c[i]+' / '+m.target,'stat'))}else{const v=S.metrics[m.id]??={count:0,evidence:''};const l=el('label','目前數量（人工紀錄）'),n=el('input');n.type='number';n.min='0';n.max='100000';n.step='1';n.value=v.count;n.onchange=()=>{const a=Number(n.value);if(!Number.isInteger(a)||a<0||a>100000){n.value=v.count;notify('請輸入有效非負整數。');return}v.count=a;save()};l.append(n);p.append(l);field(p,'佐證',v.evidence,x=>{v.evidence=x;save()})}$('indicators').append(p)})}
+function renderSkills(){$('skills').replaceChildren(el('div','能力自評：1 尚未接觸、2 需示範、3 依範例完成、4 獨立完成並驗證、5 指導同儕並改進。','panel'));for(const d of dimensions){const v=S.skills[d]??={before:0,after:0,evidence:''},p=el('div',undefined,'panel');p.append(el('h3',d));for(const k of ['before','after']){const l=el('label',k==='before'?'年初':'年底'),s=el('select');for(let i=0;i<=5;i++){const o=el('option',i?String(i):'尚未評估');o.value=i;s.append(o)}s.value=v[k];s.onchange=()=>{v[k]=Number(s.value);save();renderRadar()};l.append(s);p.append(l)}field(p,'能力證據',v.evidence,x=>{v.evidence=x;save()},true);$('skills').append(p)}const chart=el('div',undefined,'panel');chart.id='radar';$('skills').prepend(chart);renderRadar()}
+function renderRadar(){const r=$('radar');if(!r)return;const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 420 330');svg.setAttribute('width','100%');svg.style.maxWidth='440px';svg.setAttribute('aria-label','五面向能力雷達圖，未評估以零顯示');const point=(i,n)=>[210+105*n*Math.sin(i*2*Math.PI/5),160-105*n*Math.cos(i*2*Math.PI/5)];function shape(tag,attrs){const a=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>a.setAttribute(k,v));svg.append(a);return a}for(let n=1;n<=5;n++)shape('polygon',{points:dimensions.map((_,i)=>point(i,n/5).join(',')).join(' '),fill:'none',stroke:'#526681'});dimensions.forEach((d,i)=>{const [x,y]=point(i,1.18);const a=shape('text',{x,y,'text-anchor':'middle',fill:'#f1f5f9','font-size':13});a.textContent=d});for(const [k,color] of [['before','#8bb9f3'],['after','#f4c975']])shape('polygon',{points:dimensions.map((d,i)=>point(i,(S.skills[d]?.[k]||0)/5).join(',')).join(' '),fill:color,'fill-opacity':.15,stroke:color,'stroke-width':2});r.replaceChildren(el('h3','能力雷達'),svg,el('p','藍：年初｜金：年底；未評估為 0。'))}
+function renderCapsule(){const p=el('div',undefined,'panel');p.append(el('h2','寫給 2027 年底的自己'),el('p',D.letter,'letter'));field(p,'年底回信與年度反思',S.reflection,x=>{S.reflection=x;save()},true);$('capsule').replaceChildren(p)}
+function download(name,content,type){const u=URL.createObjectURL(new Blob([content],{type})),a=el('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function report(){const c=counts();return '# 2027 年度成果紀錄\n\n週/月/季：'+c.join(' / ')+'\n\n'+D.weeks.map(w=>{const v=S.weeks[w.id]||{};return '## '+w.id+' '+w.title+'\n- '+(v.done?'已完成':'待完成')+'\n- 證據：'+(v.evidence||'')+'\n- 反思：'+(v.note||'')}).join('\n\n')+'\n\n## 里程碑\n'+[...D.months,...D.quarters].map(m=>m.id+' '+m.title+'：'+(S.milestones[m.id]?.done?'已驗收':'未驗收')+'｜'+(S.milestones[m.id]?.evidence||'')).join('\n')+'\n\n## 指標與能力\n'+JSON.stringify({metrics:S.metrics,skills:S.skills},null,2)+'\n\n## 回信\n'+S.reflection}
+const tabs=[['plan','每週任務'],['flagships','季度旗艦'],['indicators','成果指標'],['skills','能力雷達'],['capsule','時光密函'],['backup','備份管理']];let active='plan';function show(id){active=id;for(const [k] of tabs)$(k).style.display=k===id?'block':'none';for(const b of $('nav').children)b.setAttribute('aria-pressed',String(b.dataset.tab===id));if(id==='plan')renderWeeks();if(id==='flagships')renderFlagships();if(id==='indicators')renderIndicators();if(id==='skills')renderSkills();if(id==='capsule')renderCapsule()}
+for(const [id,title] of tabs){const b=btn(title,()=>show(id));b.dataset.tab=id;$('nav').append(b)}for(const m of D.months){const o=el('option',m.month+' 月 '+m.title);o.value=m.month;$('month').append(o)}$('schedule').textContent=D.schedule_note;for(const id of ['query','month','pending'])$(id).addEventListener(id==='query'?'input':'change',renderWeeks);$('export').onclick=()=>download('capsule-progress-2027.json',JSON.stringify(S,null,2),'application/json');$('exportPlan').onclick=()=>download('time-capsule-2027.json',JSON.stringify(D,null,2),'application/json');$('report').onclick=()=>download('capsule-report-2027.md',report(),'text/markdown;charset=utf-8');$('import').onclick=()=>$('file').click();$('file').onchange=async()=>{try{const f=$('file').files[0];if(!f)return;if(f.size>5000000)throw Error('檔案過大');const n=normalize(JSON.parse(await f.text()));if(confirm('以備份取代目前進度？')){S=n;save();show(active);notify('匯入成功')}}catch(e){notify('匯入失敗：'+e.message)}finally{$('file').value=''}};$('reset').onclick=()=>{if(confirm('確定清除全部進度？')){S=fresh();save();show(active);notify('已清除進度')}};overview();show('plan');
+</script></body></html>

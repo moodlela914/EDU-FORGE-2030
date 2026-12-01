@@ -1,0 +1,14 @@
+{
+  "task_id": "example",
+  "roles": {
+    "curriculum-architect": "pending",
+    "inquiry-explorer": "pending",
+    "material-creator": "pending",
+    "world-builder": "pending",
+    "learning-analyst": "pending",
+    "teacher-mentor": "pending",
+    "quality-guardian": "pending"
+  },
+  "artifacts": [],
+  "review": "pending"
+}

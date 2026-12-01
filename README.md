@@ -1,0 +1,17 @@
+# EDU FORGE 2030 — Phase 01 / v0.1.0
+臺灣教師專用教育 Agent Skills 基礎專案。七個角色可獨立執行或依工作流程協作；不是已上線的多代理伺服器。
+## 快速開始（Windows / macOS / Linux）
+1. 解壓縮，保留隱藏目錄 `.agents`。
+2. 使用 Codex 或 Antigravity 開啟 EDU-FORGE-2030 根目錄，而非單一文件。
+3. 開新對話，要求「讀取 AGENTS.md，列出七個 Skills，執行 workflows/lesson-design.md」。
+4. Codex 可嘗試 `$curriculum-architect`；Antigravity 可嘗試 `/curriculum-architect`，若版本不支援，直接指定 SKILL.md 相對路徑。
+5. 有 Python 3.9+ 時執行 `python scripts/validate.py`；無需額外套件。
+## 範例指令
+- 設計國小五年級 40 分鐘 SEL 同理心課程，使用 lesson-design 工作流程。
+- 將教案製成 360 校園互動網站，使用 immersive-learning；先做場景提示詞與可操作原型，不公開部署。
+- 依 teacher-workshop 設計三小時探究讀寫 AI 研習。
+## 目錄
+`.agents/skills/` 七大 Skills；`workflows/` 三大流程；`templates/` 共用任務規格；`knowledge/` 知識索引；`projects/demo-sel/` 示範任務；`tests/` 驗收案例；`scripts/` 結構檢查。
+## 相容性及限制
+使用兩平台共用 `.agents/skills/`，未在使用者本機實際啟動 Codex 或 Antigravity。此版以檔案協定調度，尚無並行執行服務、資料庫或帳號連線。
+官方參考：https://antigravity.google/docs/skills 、https://developers.openai.com/blog/skills-agents-sdk 、https://developers.openai.com/plugins/build/skills

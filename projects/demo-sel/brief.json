@@ -1,0 +1,15 @@
+{
+  "task_id": "demo-sel",
+  "goal": "國小五年級同理心與衝突處理",
+  "audience": "國小五年級",
+  "duration_minutes": 40,
+  "constraints": [
+    "不蒐集學生個資",
+    "不公開部署"
+  ],
+  "assumptions": [
+    "示範班級，非真實資料"
+  ],
+  "sources": [],
+  "workflow": "immersive-learning"
+}

@@ -20,3 +20,7 @@ Seven role skills, three workflows, project contracts, demo brief and structural
 ## 安裝說明與品牌標示（2026-12-01）
 - 教育 Agent 百寶箱的安裝說明改為燈箱，包含原始內容、文件連結與下載入口；支援 Esc 和關閉按鈕。
 - 所有網站頁面加入使用者提供的「紅焰教學」圖樣。
+
+## 下載入口調整（2026-12-02）
+- 移除頁面中的直接 Markdown 下載入口，以及包含非技能 Markdown 檔案的專案與研習壓縮包入口；保留技能 ZIP 下載及原始檔案。
+- 課程、知識卡及成果報告匯出改為 TXT，保留內容與其他備份功能。

@@ -1556,11 +1556,6 @@
       "size": 53231
     },
     {
-      "name": "EDU-FORGE-2030-v0.1.0.zip",
-      "path": "agent-toolbox/EDU-FORGE-2030-v0.1.0.zip",
-      "size": 24542
-    },
-    {
       "name": "EDU-FORGE-individual-skills.zip",
       "path": "agent-toolbox/EDU-FORGE-individual-skills.zip",
       "size": 12471
@@ -1666,226 +1661,6 @@
       "size": 1625
     },
     {
-      "name": "README.md",
-      "path": "agent-toolbox/README.md",
-      "size": 1710
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/classroom-observer/references/output-template.md",
-      "size": 206
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/classroom-observer/references/test-cases.md",
-      "size": 555
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/classroom-observer/SKILL.md",
-      "size": 1180
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/curriculum-architect/SKILL.md",
-      "size": 1249
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/curriculum-mapper/references/output-template.md",
-      "size": 212
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/curriculum-mapper/references/test-cases.md",
-      "size": 573
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/curriculum-mapper/SKILL.md",
-      "size": 1152
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/education-data-analyst/references/output-template.md",
-      "size": 210
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/education-data-analyst/references/test-cases.md",
-      "size": 572
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/education-data-analyst/SKILL.md",
-      "size": 1230
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/education-literature-reviewer/references/output-template.md",
-      "size": 221
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/education-literature-reviewer/references/test-cases.md",
-      "size": 581
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/education-literature-reviewer/SKILL.md",
-      "size": 1238
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/inquiry-explorer/SKILL.md",
-      "size": 1199
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/item-diagnostics/references/output-template.md",
-      "size": 216
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/item-diagnostics/references/test-cases.md",
-      "size": 539
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/item-diagnostics/SKILL.md",
-      "size": 1186
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/learning-analyst/SKILL.md",
-      "size": 1257
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/learning-game-developer/references/output-template.md",
-      "size": 206
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/learning-game-developer/references/test-cases.md",
-      "size": 585
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/learning-game-developer/SKILL.md",
-      "size": 1272
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/material-creator/SKILL.md",
-      "size": 1279
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/presentation-designer/references/output-template.md",
-      "size": 206
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/presentation-designer/references/test-cases.md",
-      "size": 551
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/presentation-designer/SKILL.md",
-      "size": 1217
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/prompt-optimizer/references/output-template.md",
-      "size": 203
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/prompt-optimizer/references/test-cases.md",
-      "size": 572
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/prompt-optimizer/SKILL.md",
-      "size": 1200
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/quality-guardian/SKILL.md",
-      "size": 1338
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/teacher-digital-twin/references/output-template.md",
-      "size": 206
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/teacher-digital-twin/references/test-cases.md",
-      "size": 586
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/teacher-digital-twin/SKILL.md",
-      "size": 1233
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/teacher-mentor/SKILL.md",
-      "size": 1253
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/teaching-research-assistant/references/output-template.md",
-      "size": 218
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/teaching-research-assistant/references/test-cases.md",
-      "size": 593
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/teaching-research-assistant/SKILL.md",
-      "size": 1262
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/worksheet-designer/references/output-template.md",
-      "size": 209
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/worksheet-designer/references/test-cases.md",
-      "size": 563
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/worksheet-designer/SKILL.md",
-      "size": 1198
-    },
-    {
-      "name": "output-template.md",
-      "path": "agent-toolbox/skills/workshop-needs-analyst/references/output-template.md",
-      "size": 211
-    },
-    {
-      "name": "test-cases.md",
-      "path": "agent-toolbox/skills/workshop-needs-analyst/references/test-cases.md",
-      "size": 578
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/workshop-needs-analyst/SKILL.md",
-      "size": 1218
-    },
-    {
-      "name": "SKILL.md",
-      "path": "agent-toolbox/skills/world-builder/SKILL.md",
-      "size": 1710
-    },
-    {
       "name": "future-classroom.png",
       "path": "birthday/future-classroom.png",
       "size": 2892835
@@ -1904,11 +1679,6 @@
       "name": "future-classroom-passport.json",
       "path": "future-classroom-passport/future-classroom-passport.json",
       "size": 61079
-    },
-    {
-      "name": "future-classroom-passport.md",
-      "path": "future-classroom-passport/future-classroom-passport.md",
-      "size": 52120
     },
     {
       "name": "index.html",
@@ -1946,11 +1716,6 @@
       "size": 21692
     },
     {
-      "name": "time-capsule-2027.md",
-      "path": "time-capsule-2027/time-capsule-2027.md",
-      "size": 15972
-    },
-    {
       "name": "index.html",
       "path": "wisdom-key-pro/index.html",
       "size": 140822
@@ -1961,84 +1726,14 @@
       "size": 137750
     },
     {
-      "name": "wisdom-key-pro.md",
-      "path": "wisdom-key-pro/wisdom-key-pro.md",
-      "size": 133369
-    },
-    {
       "name": "index.html",
       "path": "workshop-armory/index.html",
       "size": 53021
     },
     {
-      "name": "README.md",
-      "path": "workshop-armory/README.md",
-      "size": 433
-    },
-    {
-      "name": "W01.md",
-      "path": "workshop-armory/W01.md",
-      "size": 4610
-    },
-    {
-      "name": "W02.md",
-      "path": "workshop-armory/W02.md",
-      "size": 4655
-    },
-    {
-      "name": "W03.md",
-      "path": "workshop-armory/W03.md",
-      "size": 4609
-    },
-    {
-      "name": "W04.md",
-      "path": "workshop-armory/W04.md",
-      "size": 4502
-    },
-    {
-      "name": "W05.md",
-      "path": "workshop-armory/W05.md",
-      "size": 4500
-    },
-    {
-      "name": "W06.md",
-      "path": "workshop-armory/W06.md",
-      "size": 4661
-    },
-    {
-      "name": "W07.md",
-      "path": "workshop-armory/W07.md",
-      "size": 4538
-    },
-    {
-      "name": "W08.md",
-      "path": "workshop-armory/W08.md",
-      "size": 4596
-    },
-    {
-      "name": "W09.md",
-      "path": "workshop-armory/W09.md",
-      "size": 4563
-    },
-    {
-      "name": "W10.md",
-      "path": "workshop-armory/W10.md",
-      "size": 4648
-    },
-    {
-      "name": "workshop-armory.zip",
-      "path": "workshop-armory/workshop-armory.zip",
-      "size": 44007
-    },
-    {
       "name": "workshops.json",
       "path": "workshop-armory/workshops.json",
       "size": 51344
-    },
-    {
-      "name": "workshops.md",
-      "path": "workshop-armory/workshops.md",
-      "size": 46040
     }
   ]
 }

@@ -30,3 +30,9 @@
 
 ### 本機驗證
 安裝 Node.js 和 Python 後，執行 `npm ci`，再執行 `npx playwright install chromium`（若尚未安裝）及 `npx playwright test --timeout=45000`。測試伺服器只監聽本機 8766 埠，使用隔離的瀏覽器資料；不代表實機或正式部署已驗證。
+
+## 欄位範例（2026-12-01）
+
+- 所有可編輯文字與數字欄位提供對應案例；空白欄位按 Tab 帶入並繼續移動焦點，觸控裝置可按「帶入範例」。既有輸入不覆蓋，Shift+Tab 維持向前移動。選單、勾選及檔案上傳維持原行為。
+- 時光膠囊及 Mission Control 的模擬成果文字明確標示非實際成果，不能直接作為完成證據。
+- 共用原生 JavaScript 原始碼位於 `scripts/example-helper.js`；執行 `python scripts/sync-examples.py` 更新各頁內嵌副本，互動工具仍維持單一 HTML。

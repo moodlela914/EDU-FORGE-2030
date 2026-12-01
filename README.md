@@ -15,3 +15,11 @@
 ## 相容性及限制
 使用兩平台共用 `.agents/skills/`，未在使用者本機實際啟動 Codex 或 Antigravity。此版以檔案協定調度，尚無並行執行服務、資料庫或帳號連線。
 官方參考：https://antigravity.google/docs/skills 、https://developers.openai.com/blog/skills-agents-sdk 、https://developers.openai.com/plugins/build/skills
+
+
+## 智慧之鑰 PRO｜50 個進階教育 AI 提示詞
+
+- [互動工作台](docs/wisdom-key-pro/index.html)（單一 HTML，無外部 API）
+- [Markdown 知識庫](docs/wisdom-key-pro/wisdom-key-pro.md)
+- [JSON 資料庫](docs/wisdom-key-pro/wisdom-key-pro.json)
+- 預定 Pages 網址：https://moodlela914.github.io/EDU-FORGE-2030/wisdom-key-pro/ （須啟用 Pages，來源 main /docs，並確認部署成功）。
